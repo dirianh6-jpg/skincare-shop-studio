@@ -1,0 +1,415 @@
+/* ==========================================
+   ESTILOS GENERALES 
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #fdfbfb;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================
+   ENCABEZADO Y NAVEGACIÓN (HEADER)
+   ========================================== */
+header {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo h1 {
+    font-size: 24px;
+    color: #cca49c; /* Tono rosa viejo/pastel */
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    font-size: 16px;
+    font-weight: 500;
+    color: #555;
+    padding: 8px 12px;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    color: #cca49c;
+    border-bottom: 2px solid #cca49c;
+}
+
+/* ==========================================
+   PIE DE PÁGINA (FOOTER)
+   ========================================== */
+footer {
+    background-color: #f4ecea;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    color: #777;
+    margin-top: 40px;
+}
+
+/* ==========================================
+   PÁGINA DE INICIO (INDEX)
+   ========================================== */
+.hero {
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.5)), url('img/hero-bg.jpg') no-repeat center center/cover;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background-color: #fcefe2; /* Color de respaldo si no hay foto */
+}
+
+.hero-content h2 {
+    font-size: 40px;
+    color: #4a3e3d;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #665a59;
+    margin-bottom: 25px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #cca49c;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #b38f87;
+}
+
+/* Productos Destacados */
+.productos-destacados, .lista-servicios, .contenedor-galeria, .contacto-seccion, .acerca-de {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.productos-destacados h2, .servicios-intro h2, .galeria-intro h2, .contacto-seccion h2, .acerca-de h2 {
+    font-size: 30px;
+    color: #4a3e3d;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.contenedor-productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tarjeta-producto {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    width: 280px;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.tarjeta-producto h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #4a3e3d;
+}
+
+.tarjeta-producto p {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.tarjeta-producto .precio {
+    font-weight: 700;
+    color: #cca49c;
+    font-size: 18px;
+}
+
+/* ==========================================
+   PÁGINA SOBRE NOSOTROS
+   ========================================== */
+.contenedor-nosotros {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+.contenedor-nosotros p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.mision-vision {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 0 5%;
+}
+
+.tarjeta-info {
+    background-color: #fef8f7;
+    border-left: 4px solid #cca49c;
+    padding: 30px;
+    width: 45%;
+    min-width: 300px;
+    text-align: left;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.tarjeta-info h3 {
+    color: #4a3e3d;
+    margin-bottom: 12px;
+}
+
+/* ==========================================
+   PÁGINA DE SERVICIOS
+   ========================================== */
+.servicios-intro, .galeria-intro {
+    padding-top: 40px;
+    text-align: center;
+}
+
+.contenedor-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tarjeta-servicio {
+    background-color: #ffffff;
+    border: 1px solid #f0e6e4;
+    border-radius: 8px;
+    padding: 30px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.tarjeta-servicio h3 {
+    color: #4a3e3d;
+    margin-bottom: 12px;
+}
+
+.tarjeta-servicio p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.precio-servicio {
+    font-weight: bold;
+    color: #cca49c;
+    font-size: 18px;
+    text-align: right;
+}
+
+/* ==========================================
+   PÁGINA DE GALERÍA (GRID)
+   ========================================== */
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.item-galeria {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    height: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.item-galeria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.item-galeria:hover img {
+    transform: scale(1.1);
+}
+
+.capa-texto {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(74, 62, 61, 0.7);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.item-galeria:hover .capa-texto {
+    opacity: 1;
+}
+
+/* ==========================================
+   PÁGINA DE CONTACTO
+   ========================================== */
+.contenedor-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.formulario-contacto {
+    flex: 1;
+    min-width: 320px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.grupo-campo {
+    margin-bottom: 20px;
+}
+
+.grupo-campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: #4a3e3d;
+}
+
+.grupo-campo input, .grupo-campo textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    font-size: 15px;
+}
+
+.grupo-campo input:focus, .grupo-campo textarea:focus {
+    border-color: #cca49c;
+}
+
+.btn-enviar {
+    background-color: #cca49c;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #b38f87;
+}
+
+.info-contacto {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+.info-contacto h3 {
+    margin-bottom: 20px;
+    color: #4a3e3d;
+}
+
+.info-contacto p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* ==========================================
+   RESPONSIVE (PANTALLAS MOVILES)
+   ========================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 15px;
+    }
+    nav ul {
+        margin-top: 15px;
+    }
+    nav ul li {
+        margin: 0 10px;
+    }
+    .hero-content h2 {
+        font-size: 28px;
+    }
+    .tarjeta-info {
+        width: 100%;
+    }
+}
