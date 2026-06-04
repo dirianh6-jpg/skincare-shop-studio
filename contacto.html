@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - SkinCare Studio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado y Menú de Navegación -->
+    <header>
+        <div class="logo">
+            <h1>SkinCare Studio</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de Contacto -->
+    <section class="contacto-seccion">
+        <h2>Ponte en Contacto con Nosotros</h2>
+        <p>¿Tienes alguna duda o te gustaría agendar una cita para consentir tu piel? Escríbenos y te responderemos lo antes posible.</p>
+
+        <div class="contenedor-contacto">
+            
+            <!-- Formulario de Contacto -->
+            <form action="#" method="POST" class="formulario-contacto">
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej. Valeria Munguía" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="Ej. 9999-9999">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="mensaje">Mensaje o Consulta:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos qué tratamiento te interesa o cuáles son tus dudas..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            </form>
+
+            <!-- Información Adicional de Contacto -->
+            <div class="info-contacto">
+                <h3>Detalles de Atención</h3>
+                <p><strong>Ubicación:</strong> San Pedro Sula, Honduras</p>
+                <p><strong>Horario:</strong> Lunes a Sábado: 8:00 AM - 6:00 PM</p>
+                <p><strong>Teléfono / WhatsApp:</strong> +504 9999-9999</p>
+                <p><strong>Correo:</strong> info@skincarestudio.com</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; 2026 Tienda Estudio de Cuidado de la Piel. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
